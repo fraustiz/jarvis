@@ -25,9 +25,13 @@ L'installeur télécharge, avec ton accord, uv, Claude Code, les bibliothèques 
 - « Jarvis, quelle heure est-il ? » ou maintiens **Ctrl droit** et parle
 - Après une réponse, tu peux enchaîner quelques secondes sans redire « Jarvis »
 - « Stop », ou « Jarvis, … », pour l'interrompre. **Échap deux fois** arrête tout
-- Icône près de l'horloge : voix, sons, réveil, diagnostic, journal, quitter
+- Icône près de l'horloge : voix, sons, réveil, diagnostic, mise à jour, journal, quitter
 
 **Il t'entend mal ?** Lance `apprendre.cmd` (4 minutes) : il apprend ta façon de dire « Jarvis ». Tes enregistrements ne sont pas gardés. Relance ensuite Jarvis.
+
+## Mettre à jour
+
+Icône près de l'horloge, puis « Mettre à jour » (ou double-clique sur `mettre-a-jour.cmd`). Il montre la nouveauté, demande ton accord, puis relance Jarvis. Tes réglages et ta voix sont gardés. Rien ne se met à jour tout seul.
 
 ## Ce qu'il peut faire sans demander
 

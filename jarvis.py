@@ -881,6 +881,7 @@ class Jarvis:
             pystray.MenuItem("Enchaîner sans redire « Jarvis »", basculer("suite"), checked=lambda _: reglages["suite"]),
             pystray.MenuItem("Nouvelle conversation", nouvelle),
             pystray.MenuItem("Diagnostic", lambda *_: threading.Thread(target=self.diagnostic, daemon=True).start()),
+            pystray.MenuItem("Mettre à jour", lambda *_: os.startfile(ICI / "mettre-a-jour.cmd")),
             pystray.MenuItem("Ouvrir le journal", lambda *_: os.startfile(DONNEES / "jarvis.log")),
             pystray.MenuItem("Quitter", lambda *_: self.f.faire(self.quitter)),
         )).run_detached()
